@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AR+Guides&display=swap');
+
+/* selectores de etiqueta*/
+li {
+    color: rgb(32, 245, 4);
+    background-size: 30px;
+}
+
+/* selectores de clase*/
+.Li {
+    font-weight: bold;
+    word-spacing: 20px;
+}
+
+/* selectores de clase*/
+#Li {
+    text-decoration-line: line-through;
+    text-decoration-style: double;
+    text-decoration-color: rgb(190, 130, 130);
+    text-decoration-thickness: 1px;
+}
+ /*Aplicar selector universal*/
+ * {
+    background: black;
+    color: white;
+ }
+ /*Aplicar selector convinados */
+
+ /*Selector hijo directo >*/
+ div > p1 {
+    color: green;
+    font-size: 60px;
+ }
+/*Selector de hermano adyacente + */
+select ~ option {
+    color: brown;
+    font-size: 90px;
+}
+

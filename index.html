@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de Selectores</title>
+    <style>
+        /* Selector por elemento */
+        p {
+            color: blue;
+        }
+
+        /* Selector por clase */
+        .destacado {
+            font-weight: bold;
+        }
+
+        /* Selector por id */
+        #importante {
+            font-size: 20px;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <p class="destacado">Texto en negrita</p>
+    <p id="importante">Texto importante</p>
+    <header>
+        <h1>Titulo pagina Web</h1>
+        <nav>
+            <ul>
+                <li>Texto Li "Etiqueta liv" </li>
+                <li class="Li">Texto Li "Etiqueta liv" y "Class Clase Li"</li>
+                <li id="Li">Texto li "Etiqueta liv" y "Id li"</li>
+                <li class="Li" id="">Texto Li "Etiqueta liv", Class Clase Li" y "Id li"</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <table border="1px">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Edad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan</td>
+                        <td>Bernal</td>
+                        <td>3000000000</td>
+                    </tr>
+                    <tr>
+                        <td>Pedro</td>
+                        <td>Jorge</td>
+                        <td>3111111111</td>
+                    </tr>
+                    <tr>
+                        <td>Samuel</td>
+                        <td>Rojas</td>
+                        <td>3222222222</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <article>
+            <section>
+                <h3>Formulario para ejercicio de selectores convinados (Etiqueta h3)</h3>
+                    <div>
+                        <p1>Texto 1 (Etiqueta p1) Primero</p1>
+                    </div>
+                    <div>
+                        <p1>Texto 2 (Etiqueta p1)</p1>
+                    </div>
+                    <div>
+                        <fieldset>
+                            <p1>Texto 4 (Etiqueta p1 dentro de fieldset )</p1>
+                        </fieldset>
+                        
+                    </div>
+            </section>
+            <fieldset>
+                <legend>Formulario de datos</legend>
+                <label> nombre</label>
+
+                <br>
+                <label >Apellido</label>
+                <select required>
+                    <option disabled selected>-- Selecciona un apellido --</option>
+                    <option>Pérez</option>
+                    <option>García</option>
+                    <option>López</option>
+                    <option>Rodríguez</option>
+                    <option>Martínez</option>
+                </select>
+                <br>
+                <br>
+            </fieldset>
+        </article>
+    </main>
+    
+</body>
+</html>
